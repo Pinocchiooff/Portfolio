@@ -1,0 +1,15 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{color-scheme:dark}
+body{background:#070A10;color:#F8FAFC;font-family:Inter,system-ui,sans-serif;line-height:1.65}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+:focus-visible{outline:2px solid #38BDF8;outline-offset:3px}
+em{font-family:'Instrument Serif',serif;font-size:1.12em}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.75rem}
+.muted{color:#94A3B8}
+.card{background:#0D121C;border:1px solid rgba(255,255,255,.1);border-radius:6px}
+.glass{background:rgba(8,12,20,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:1.5rem}
+.btn{display:inline-block;border:1px solid rgba(255,255,255,.2);border-radius:4px;padding:.55rem 1rem;font-size:.875rem;cursor:pointer}
+.btn:hover{border-color:#38BDF8}
+.primary{background:#38BDF8;color:#070A10;border-color:#38BDF8;font-weight:600}
+.tag{border:1px solid rgba(255,255,255,.1);border-radius:3px;padding:.2rem .5rem}
+.wrap{max-width:72rem;margin:auto;padding:5rem 1.25rem}
